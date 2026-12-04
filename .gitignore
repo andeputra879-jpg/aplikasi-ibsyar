@@ -1,0 +1,22 @@
+# dependensi & hasil build
+node_modules/
+.next/
+out/
+coverage/
+
+# rahasia & lingkungan lokal
+.env
+.env.*
+!.env.example
+
+# data siswa (jangan pernah di-commit)
+*.csv
+siswa-*.csv
+nilai-*.csv
+
+# lain-lain
+.vercel/
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+next-env.d.ts
